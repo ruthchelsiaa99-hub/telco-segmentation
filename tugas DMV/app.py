@@ -11,7 +11,7 @@ from sklearn.preprocessing import StandardScaler
 
 st.set_page_config(page_title="Segmentasi Pelanggan Telco", page_icon="📊", layout="wide")
 
-CSV_NAME = "WA_Fn-UseC_-Telco-Customer-Churn.csv"
+CSV_NAME = os.path.join(os.path.dirname(os.path.abspath(__file__)), "WA_Fn-UseC_-Telco-Customer-Churn.csv")
 
 
 # ---------------------------------------------------------------
